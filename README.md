@@ -60,10 +60,10 @@ Switch(config-if-range)# switchport access vlan 20<br>
 Switch(config-if-range)# exit<br>
 ________________________________________
 # Output (Screenshots)
-•	VLAN configuration on switch<br>
-•	PC IP settings<br>
-•	Successful ping between PCs in the same VLAN<br>
-•	Failed ping between PCs in different VLANs<br>
+<img width="1293" height="768" alt="image" src="https://github.com/user-attachments/assets/5f073dff-ad2f-450d-ac52-22137f58f89a" />
+<img width="1310" height="768" alt="image" src="https://github.com/user-attachments/assets/caab1094-975f-4907-8932-cd2b80d43620" />
+<img width="1293" height="768" alt="image" src="https://github.com/user-attachments/assets/1b41d3a7-288f-4b28-b8c6-7b298fcbefde" />
+
 ________________________________________
 # Result
 Successfully created and configured VLANs on a managed switch. Verified that only PCs within the same VLAN could communicate with each other.
